@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Labb 1</title>
+    <!--Reflektion på uppgift 1:
+    1. Ordningen av <Spript>-tagen har stor betydelse eftersom JavaScript körs i den ordning filen laddas.
+       När scriptet ligger i <head> utan defer kan man köra koden innan HTML-elmenten har laddats, vilket kan resultera i fel.
+       Skulle xepelvis script-taggen ligga sist i <body> har då all HTML laddats innan scriptet körs.
+
+    2."Defer" attributet gör att scriptet laddas parallellt dock bara när all HTML-DOm:en har laddats.
+       Det leder till att man kan ha <script> i <head> utan att behöva oroa sig för att koden körs för tidigt.
+    -->
+</head>
+<body>
+
+    <h1>JavaScript Labb 1</h1>
+
+    <!--Koppling til JS-->
+    <script src="script.js" defer></script>
+</body>
+</html>
